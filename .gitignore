@@ -19,3 +19,4 @@ package-lock.json
 /.turbo/
 /.cache/
 public/customers/**/thumbs.db
+.env
