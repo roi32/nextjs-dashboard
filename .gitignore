@@ -20,3 +20,4 @@ package-lock.json
 /.cache/
 public/customers/**/thumbs.db
 .env
+!nextjs-dashboard/pnpm-lock.yaml
