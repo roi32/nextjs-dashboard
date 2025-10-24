@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     title: 'Edit Invoice',
 };
 
-
+// @ts-ignore
 export default async function Page({
     params,
 }: {
